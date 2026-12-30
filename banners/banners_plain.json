@@ -20002,14 +20002,32 @@
  "Linux version 5.15.0-199-generic (buildd@lcy02-amd64-028) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #209-Ubuntu SMP Thu Sep 24 11:02:41 UTC 2026 (Ubuntu 5.15.0-199.209-generic 5.15.216)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0/Ubuntu_5.15.0-199-generic_5.15.0-199.209_amd64.json.xz"
  ],
+ "Linux version 5.15.0-199-lowlatency (buildd@lcy02-amd64-035) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #209-Ubuntu SMP PREEMPT Tue Nov 10 20:24:38 UTC 2026 (Ubuntu 5.15.0-199.209-lowlatency 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-199-lowlatency_5.15.0-199.209_amd64.json.xz"
+ ],
  "Linux version 5.15.0-202-generic (buildd@lcy02-amd64-106) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #212-Ubuntu SMP Thu Oct 15 16:49:38 UTC 2026 (Ubuntu 5.15.0-202.212-generic 5.15.222)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-202-generic_5.15.0-202.212_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-202-lowlatency (buildd@lcy02-amd64-076) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #212-Ubuntu SMP PREEMPT Thu Dec 3 04:05:23 UTC 2026 (Ubuntu 5.15.0-202.212-lowlatency 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-202-lowlatency_5.15.0-202.212_amd64.json.xz"
  ],
  "Linux version 5.15.0-203-generic (buildd@lcy02-amd64-100) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #213-Ubuntu SMP Fri Oct 23 13:21:06 UTC 2026 (Ubuntu 5.15.0-203.213-generic 5.15.223)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-203-generic_5.15.0-203.213_amd64.json.xz"
  ],
  "Linux version 5.15.0-204-generic (buildd@lcy02-amd64-043) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #214-Ubuntu SMP Fri Nov 6 00:52:52 UTC 2026 (Ubuntu 5.15.0-204.214-generic 5.15.224)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-204-generic_5.15.0-204.214_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-205-lowlatency (buildd@lcy02-amd64-054) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #215-Ubuntu SMP PREEMPT Thu Dec 10 07:40:49 UTC 2026 (Ubuntu 5.15.0-205.215-lowlatency 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-205-lowlatency_5.15.0-205.215_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-208-generic (buildd@lcy02-amd64-015) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #218-Ubuntu SMP Wed Dec 2 18:48:38 UTC 2026 (Ubuntu 5.15.0-208.218-generic 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-208-generic_5.15.0-208.218_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-217-generic (buildd@lcy02-amd64-042) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #227-Ubuntu SMP Mon Dec 7 20:28:08 UTC 2026 (Ubuntu 5.15.0-217.227-generic 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-217-generic_5.15.0-217.227_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-219-generic (buildd@lcy02-amd64-093) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.5) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #229-Ubuntu SMP Fri Dec 25 11:53:43 UTC 2026 (Ubuntu 5.15.0-219.229-generic 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-219-generic_5.15.0-219.229_amd64.json.xz"
  ],
  "Linux version 5.15.0-1002-gke (buildd@lcy02-amd64-113) (gcc (Ubuntu 11.2.0-19ubuntu1) 11.2.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #2-Ubuntu SMP Thu Apr 7 09:28:13 UTC 2022 (Ubuntu 5.15.0-1002.2-gke 5.15.30)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0/Ubuntu_5.15.0-1002-gke_5.15.0-1002.2_amd64.json.xz"
@@ -23293,6 +23311,9 @@
  "Linux version 5.15.0-1104-gke (buildd@lcy02-amd64-064) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #110-Ubuntu SMP Thu May 7 13:08:00 UTC 2026 (Ubuntu 5.15.0-1104.110-gke 5.15.199)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1104-gke_5.15.0-1104.110_amd64.json.xz"
  ],
+ "Linux version 5.15.0-1104-gkeop (buildd@lcy02-amd64-028) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #112-Ubuntu SMP Thu Nov 12 22:10:58 UTC 2026 (Ubuntu 5.15.0-1104.112-gkeop 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1104-gkeop_5.15.0-1104.112_amd64.json.xz"
+ ],
  "Linux version 5.15.0-1104-ibm (buildd@lcy02-amd64-058) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #108-Ubuntu SMP Thu Jun 11 19:39:48 UTC 2026 (Ubuntu 5.15.0-1104.108-ibm 5.15.200)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1104-ibm_5.15.0-1104.108_amd64.json.xz"
  ],
@@ -23367,6 +23388,9 @@
  ],
  "Linux version 5.15.0-1107-gke (buildd@lcy02-amd64-006) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #113-Ubuntu SMP Fri Jun 19 19:50:25 UTC 2026 (Ubuntu 5.15.0-1107.113-gke 5.15.200)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1107-gke_5.15.0-1107.113_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1107-gkeop (buildd@lcy02-amd64-065) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #115-Ubuntu SMP Thu Dec 3 06:47:38 UTC 2026 (Ubuntu 5.15.0-1107.115-gkeop 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1107-gkeop_5.15.0-1107.115_amd64.json.xz"
  ],
  "Linux version 5.15.0-1107-ibm (buildd@lcy02-amd64-094) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #111-Ubuntu SMP Wed Jul 22 13:09:26 UTC 2026 (Ubuntu 5.15.0-1107.111-ibm 5.15.209)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1107-ibm_5.15.0-1107.111_amd64.json.xz"
@@ -23509,6 +23533,9 @@
  "Linux version 5.15.0-1112-gke (buildd@lcy02-amd64-016) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #118-Ubuntu SMP Fri Sep 4 16:18:42 UTC 2026 (Ubuntu 5.15.0-1112.118-gke 5.15.209)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1112-gke_5.15.0-1112.118_amd64.json.xz"
  ],
+ "Linux version 5.15.0-1112-gkeop (buildd@lcy02-amd64-107) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #120-Ubuntu SMP Fri Dec 11 11:14:15 UTC 2026 (Ubuntu 5.15.0-1112.120-gkeop 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1112-gkeop_5.15.0-1112.120_amd64.json.xz"
+ ],
  "Linux version 5.15.0-1112-ibm (buildd@lcy02-amd64-107) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #116-Ubuntu SMP Mon Sep 28 13:13:13 UTC 2026 (Ubuntu 5.15.0-1112.116-ibm 5.15.216)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0/Ubuntu_5.15.0-1112-ibm_5.15.0-1112.116_amd64.json.xz"
  ],
@@ -23538,6 +23565,9 @@
  ],
  "Linux version 5.15.0-1113-intel-iotg (buildd@lcy02-amd64-111) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #119-Ubuntu SMP Mon Sep 28 14:01:04 UTC 2026 (Ubuntu 5.15.0-1113.119-intel-iotg 5.15.216)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0/Ubuntu_5.15.0-1113-intel-iotg_5.15.0-1113.119_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1113-kvm (buildd@lcy02-amd64-003) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #118-Ubuntu SMP Tue Nov 10 20:09:24 UTC 2026 (Ubuntu 5.15.0-1113.118-kvm 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1113-kvm_5.15.0-1113.118_amd64.json.xz"
  ],
  "Linux version 5.15.0-1113-nvidia (buildd@lcy02-amd64-033) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #114-Ubuntu SMP Tue Sep 29 02:18:52 UTC 2026 (Ubuntu 5.15.0-1113.114-nvidia 5.15.216)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0/Ubuntu_5.15.0-1113-nvidia_5.15.0-1113.114_amd64.json.xz"
@@ -23593,6 +23623,9 @@
  "Linux version 5.15.0-1115-gke (buildd@lcy02-amd64-040) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #121-Ubuntu SMP Fri Oct 16 08:52:41 UTC 2026 (Ubuntu 5.15.0-1115.121-gke 5.15.222)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1115-gke_5.15.0-1115.121_amd64.json.xz"
  ],
+ "Linux version 5.15.0-1115-ibm (buildd@lcy02-amd64-042) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #119-Ubuntu SMP Thu Nov 12 22:12:06 UTC 2026 (Ubuntu 5.15.0-1115.119-ibm 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1115-ibm_5.15.0-1115.119_amd64.json.xz"
+ ],
  "Linux version 5.15.0-1115-intel-iotg (buildd@lcy02-amd64-112) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #121-Ubuntu SMP Wed Oct 28 16:26:53 UTC 2026 (Ubuntu 5.15.0-1115.121-intel-iotg 5.15.223)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1115-intel-iotg_5.15.0-1115.121_amd64.json.xz"
  ],
@@ -23616,6 +23649,18 @@
  ],
  "Linux version 5.15.0-1116-gke (buildd@lcy02-amd64-070) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #122-Ubuntu SMP Wed Oct 28 19:35:14 UTC 2026 (Ubuntu 5.15.0-1116.122-gke 5.15.223)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1116-gke_5.15.0-1116.122_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1116-intel-iotg (buildd@lcy02-amd64-076) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #122-Ubuntu SMP Sat Nov 14 02:47:00 UTC 2026 (Ubuntu 5.15.0-1116.122-intel-iotg 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1116-intel-iotg_5.15.0-1116.122_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1116-kvm (buildd@lcy02-amd64-119) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #121-Ubuntu SMP Thu Dec 3 07:16:12 UTC 2026 (Ubuntu 5.15.0-1116.121-kvm 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1116-kvm_5.15.0-1116.121_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1116-nvidia (buildd@lcy02-amd64-060) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #117-Ubuntu SMP Thu Nov 12 22:27:08 UTC 2026 (Ubuntu 5.15.0-1116.117-nvidia 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1116-nvidia_5.15.0-1116.117_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1116-nvidia-lowlatency (buildd@lcy02-amd64-060) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #117-Ubuntu SMP PREEMPT Thu Nov 12 23:12:01 UTC 2026 (Ubuntu 5.15.0-1116.117-nvidia-lowlatency 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1116-nvidia-lowlatency_5.15.0-1116.117_amd64.json.xz"
  ],
  "Linux version 5.15.0-1116-oracle (buildd@lcy02-amd64-074) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #122-Ubuntu SMP Fri Oct 16 07:38:04 UTC 2026 (Ubuntu 5.15.0-1116.122-oracle 5.15.222)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1116-oracle_5.15.0-1116.122_amd64.json.xz"
@@ -23650,6 +23695,18 @@
  "Linux version 5.15.0-1118-gcp (buildd@lcy02-amd64-052) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #128-Ubuntu SMP Thu Sep 17 19:07:36 UTC 2026 (Ubuntu 5.15.0-1118.128-gcp 5.15.216)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1118-gcp_5.15.0-1118.128_amd64.json.xz"
  ],
+ "Linux version 5.15.0-1118-ibm (buildd@lcy02-amd64-022) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #122-Ubuntu SMP Thu Dec 3 05:45:40 UTC 2026 (Ubuntu 5.15.0-1118.122-ibm 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1118-ibm_5.15.0-1118.122_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1118-nvidia (buildd@lcy02-amd64-072) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #119-Ubuntu SMP Wed Dec 2 23:47:10 UTC 2026 (Ubuntu 5.15.0-1118.119-nvidia 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1118-nvidia_5.15.0-1118.119_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1118-nvidia-lowlatency (buildd@lcy02-amd64-072) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #119-Ubuntu SMP PREEMPT Thu Dec 3 00:28:43 UTC 2026 (Ubuntu 5.15.0-1118.119-nvidia-lowlatency 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1118-nvidia-lowlatency_5.15.0-1118.119_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1118-oracle (buildd@lcy02-amd64-040) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #124-Ubuntu SMP Thu Nov 12 05:00:55 UTC 2026 (Ubuntu 5.15.0-1118.124-oracle 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1118-oracle_5.15.0-1118.124_amd64.json.xz"
+ ],
  "Linux version 5.15.0-1119-aws (buildd@lcy02-amd64-089) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #126-Ubuntu SMP Thu Oct 15 22:16:56 UTC 2026 (Ubuntu 5.15.0-1119.126-aws 5.15.222)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1119-aws_5.15.0-1119.126_amd64.json.xz"
  ],
@@ -23662,6 +23719,9 @@
  "Linux version 5.15.0-1119-gcp (buildd@lcy02-amd64-053) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #129-Ubuntu SMP Mon Sep 28 11:45:14 UTC 2026 (Ubuntu 5.15.0-1119.129-gcp 5.15.216)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0/Ubuntu_5.15.0-1119-gcp_5.15.0-1119.129_amd64.json.xz"
  ],
+ "Linux version 5.15.0-1119-kvm (buildd@lcy02-amd64-064) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #124-Ubuntu SMP Fri Dec 11 15:25:33 UTC 2026 (Ubuntu 5.15.0-1119.124-kvm 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1119-kvm_5.15.0-1119.124_amd64.json.xz"
+ ],
  "Linux version 5.15.0-1120-aws (buildd@lcy02-amd64-036) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #127-Ubuntu SMP Tue Oct 27 05:09:56 UTC 2026 (Ubuntu 5.15.0-1120.127-aws 5.15.223)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1120-aws_5.15.0-1120.127_amd64.json.xz"
  ],
@@ -23670,6 +23730,12 @@
  ],
  "Linux version 5.15.0-1120-gcp (buildd@lcy02-amd64-037) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #130-Ubuntu SMP Thu Oct 15 22:22:10 UTC 2026 (Ubuntu 5.15.0-1120.130-gcp 5.15.222)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1120-gcp_5.15.0-1120.130_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1120-gke (buildd@lcy02-amd64-058) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #126-Ubuntu SMP Thu Dec 3 06:33:38 UTC 2026 (Ubuntu 5.15.0-1120.126-gke 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1120-gke_5.15.0-1120.126_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1121-aws (buildd@lcy02-amd64-015) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #128-Ubuntu SMP Tue Nov 10 19:00:38 UTC 2026 (Ubuntu 5.15.0-1121.128-aws 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1121-aws_5.15.0-1121.128_amd64.json.xz"
  ],
  "Linux version 5.15.0-1121-azure (buildd@lcy02-amd64-001) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #130-Ubuntu SMP Fri Aug 14 15:28:09 UTC 2026 (Ubuntu 5.15.0-1121.130-azure 5.15.209)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1121-azure_5.15.0-1121.130_amd64.json.xz"
@@ -23680,17 +23746,38 @@
  "Linux version 5.15.0-1121-gcp (buildd@lcy02-amd64-084) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #131-Ubuntu SMP Wed Oct 28 19:36:45 UTC 2026 (Ubuntu 5.15.0-1121.131-gcp 5.15.223)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1121-gcp_5.15.0-1121.131_amd64.json.xz"
  ],
+ "Linux version 5.15.0-1121-ibm (buildd@lcy02-amd64-053) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #125-Ubuntu SMP Thu Dec 10 11:13:12 UTC 2026 (Ubuntu 5.15.0-1121.125-ibm 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1121-ibm_5.15.0-1121.125_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1121-nvidia (buildd@lcy02-amd64-022) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #122-Ubuntu SMP Thu Dec 10 09:39:02 UTC 2026 (Ubuntu 5.15.0-1121.122-nvidia 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1121-nvidia_5.15.0-1121.122_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1121-nvidia-lowlatency (buildd@lcy02-amd64-022) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #122-Ubuntu SMP PREEMPT Thu Dec 10 10:25:03 UTC 2026 (Ubuntu 5.15.0-1121.122-nvidia-lowlatency 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1121-nvidia-lowlatency_5.15.0-1121.122_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1121-oracle (buildd@lcy02-amd64-077) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #127-Ubuntu SMP Thu Dec 3 06:08:04 UTC 2026 (Ubuntu 5.15.0-1121.127-oracle 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1121-oracle_5.15.0-1121.127_amd64.json.xz"
+ ],
  "Linux version 5.15.0-1122-azure (buildd@lcy02-amd64-027) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #131-Ubuntu SMP Tue Sep 8 20:45:51 UTC 2026 (Ubuntu 5.15.0-1122.131-azure 5.15.209)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1122-azure_5.15.0-1122.131_amd64.json.xz"
  ],
  "Linux version 5.15.0-1122-azure-fde (buildd@lcy02-amd64-052) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #131-Ubuntu SMP Thu Sep 17 15:24:04 UTC 2026 (Ubuntu 5.15.0-1122.131-azure-fde 5.15.216)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1122-azure-fde_5.15.0-1122.131_amd64.json.xz"
  ],
+ "Linux version 5.15.0-1122-gcp (buildd@lcy02-amd64-078) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #132-Ubuntu SMP Thu Nov 12 22:09:24 UTC 2026 (Ubuntu 5.15.0-1122.132-gcp 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1122-gcp_5.15.0-1122.132_amd64.json.xz"
+ ],
  "Linux version 5.15.0-1123-azure (buildd@lcy02-amd64-038) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #132-Ubuntu SMP Wed Sep 16 19:50:51 UTC 2026 (Ubuntu 5.15.0-1123.132-azure 5.15.216)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1123-azure_5.15.0-1123.132_amd64.json.xz"
  ],
  "Linux version 5.15.0-1123-azure-fde (buildd@lcy02-amd64-119) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #132-Ubuntu SMP Tue Sep 29 07:55:53 UTC 2026 (Ubuntu 5.15.0-1123.132-azure-fde 5.15.216)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0/Ubuntu_5.15.0-1123-azure-fde_5.15.0-1123.132_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1123-gke (buildd@lcy02-amd64-089) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #129-Ubuntu SMP Wed Dec 9 09:37:25 UTC 2026 (Ubuntu 5.15.0-1123.129-gke 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1123-gke_5.15.0-1123.129_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1124-aws (buildd@lcy02-amd64-001) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #131-Ubuntu SMP Thu Dec 3 04:28:54 UTC 2026 (Ubuntu 5.15.0-1124.131-aws 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1124-aws_5.15.0-1124.131_amd64.json.xz"
  ],
  "Linux version 5.15.0-1124-azure (buildd@lcy02-amd64-113) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #133-Ubuntu SMP Mon Sep 28 11:45:54 UTC 2026 (Ubuntu 5.15.0-1124.133-azure 5.15.216)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0/Ubuntu_5.15.0-1124-azure_5.15.0-1124.133_amd64.json.xz"
@@ -23704,8 +23791,38 @@
  "Linux version 5.15.0-1125-azure-fde (buildd@lcy02-amd64-119) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #134-Ubuntu SMP Wed Oct 28 19:52:06 UTC 2026 (Ubuntu 5.15.0-1125.134-azure-fde 5.15.223)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1125-azure-fde_5.15.0-1125.134_amd64.json.xz"
  ],
+ "Linux version 5.15.0-1125-gcp (buildd@lcy02-amd64-031) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #135-Ubuntu SMP Thu Dec 3 05:27:39 UTC 2026 (Ubuntu 5.15.0-1125.135-gcp 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1125-gcp_5.15.0-1125.135_amd64.json.xz"
+ ],
  "Linux version 5.15.0-1126-azure (buildd@lcy02-amd64-011) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #135-Ubuntu SMP Tue Oct 27 20:00:00 UTC 2026 (Ubuntu 5.15.0-1126.135-azure 5.15.223)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1126-azure_5.15.0-1126.135_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1126-azure-fde (buildd@lcy02-amd64-008) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #135-Ubuntu SMP Mon Nov 16 23:31:12 UTC 2026 (Ubuntu 5.15.0-1126.135-azure-fde 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1126-azure-fde_5.15.0-1126.135_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1126-oracle (buildd@lcy02-amd64-022) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #132-Ubuntu SMP Fri Dec 11 11:23:57 UTC 2026 (Ubuntu 5.15.0-1126.132-oracle 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1126-oracle_5.15.0-1126.132_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1127-aws (buildd@lcy02-amd64-010) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #134-Ubuntu SMP Fri Dec 11 15:26:43 UTC 2026 (Ubuntu 5.15.0-1127.134-aws 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1127-aws_5.15.0-1127.134_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1127-azure (buildd@lcy02-amd64-006) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #136-Ubuntu SMP Mon Nov 16 07:51:01 UTC 2026 (Ubuntu 5.15.0-1127.136-azure 5.15.224)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1127-azure_5.15.0-1127.136_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1128-gcp (buildd@lcy02-amd64-032) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #138-Ubuntu SMP Fri Dec 11 03:11:28 UTC 2026 (Ubuntu 5.15.0-1128.138-gcp 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1128-gcp_5.15.0-1128.138_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1129-azure-fde (buildd@lcy02-amd64-057) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #138-Ubuntu SMP Thu Dec 3 05:26:29 UTC 2026 (Ubuntu 5.15.0-1129.138-azure-fde 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1129-azure-fde_5.15.0-1129.138_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1130-azure (buildd@lcy02-amd64-045) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #139-Ubuntu SMP Thu Dec 3 04:41:28 UTC 2026 (Ubuntu 5.15.0-1130.139-azure 5.15.225)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1130-azure_5.15.0-1130.139_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1130-azure-fde (buildd@lcy02-amd64-079) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #139-Ubuntu SMP Thu Dec 10 23:15:53 UTC 2026 (Ubuntu 5.15.0-1130.139-azure-fde 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1130-azure-fde_5.15.0-1130.139_amd64.json.xz"
+ ],
+ "Linux version 5.15.0-1133-azure (buildd@lcy02-amd64-056) (gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #142-Ubuntu SMP Thu Dec 10 12:21:53 UTC 2026 (Ubuntu 5.15.0-1133.142-azure 5.15.227)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-5.15.0-2/Ubuntu_5.15.0-1133-azure_5.15.0-1133.142_amd64.json.xz"
  ],
  "Linux version 5.15.0-kali3-amd64 (devel@kali.org) (gcc-11 (Debian 11.2.0-14) 11.2.0, GNU ld (GNU Binutils for Debian) 2.37.90.20220123) #1 SMP Debian 5.15.15-2kali1 (2022-01-31)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-KaliLinux-amd64-5.15.0/KaliLinux_5.15.0-kali3-amd64_5.15.15-2kali1_amd64.json.xz"
@@ -27478,6 +27595,33 @@
  "Linux version 6.8.0-149-lowlatency (buildd@lcy02-amd64-094) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #149.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 27 21:53:38 UTC 2026 (Ubuntu 6.8.0-149.149.1-lowlatency 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-149-lowlatency_6.8.0-149.149.1_amd64.json.xz"
  ],
+ "Linux version 6.8.0-151-generic (buildd@lcy02-amd64-009) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #151-Ubuntu SMP PREEMPT_DYNAMIC Wed Nov 11 01:28:36 UTC 2026 (Ubuntu 6.8.0-151.151-generic 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-151-generic_6.8.0-151.151_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-151-generic (buildd@lcy02-amd64-072) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #151~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov 13 19:54:00 UTC  (Ubuntu 6.8.0-151.151~22.04.1-generic 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-151-generic_6.8.0-151.151.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-155-generic (buildd@lcy02-amd64-014) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #155-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 12:32:28 UTC 2026 (Ubuntu 6.8.0-155.155-generic 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-155-generic_6.8.0-155.155_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-155-lowlatency (buildd@lcy02-amd64-070) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #155.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  3 14:22:41 UTC 2026 (Ubuntu 6.8.0-155.155.1-lowlatency 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-155-lowlatency_6.8.0-155.155.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-163-generic (buildd@lcy02-amd64-001) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #163~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec 10 23:03:08 UTC  (Ubuntu 6.8.0-163.163~22.04.1-generic 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-163-generic_6.8.0-163.163.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-163-generic (buildd@lcy02-amd64-014) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #163-Ubuntu SMP PREEMPT_DYNAMIC Mon Dec  7 15:11:42 UTC 2026 (Ubuntu 6.8.0-163.163-generic 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-163-generic_6.8.0-163.163_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-163-lowlatency (buildd@lcy02-amd64-030) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #163.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Dec 11 00:26:54 UTC 2026 (Ubuntu 6.8.0-163.163.1-lowlatency 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-163-lowlatency_6.8.0-163.163.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-163-lowlatency (buildd@lcy02-amd64-097) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #163.1~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Dec 11 04:16:21 UT (Ubuntu 6.8.0-163.163.1~22.04.1-lowlatency 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-163-lowlatency_6.8.0-163.163.1.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-166-generic (buildd@lcy02-amd64-057) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #166-Ubuntu SMP PREEMPT_DYNAMIC Fri Dec 25 13:16:34 UTC 2026 (Ubuntu 6.8.0-166.166-generic 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-166-generic_6.8.0-166.166_amd64.json.xz"
+ ],
  "Linux version 6.8.0-1001-aws (buildd@lcy02-amd64-029) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.2.0-13ubuntu1) 13.2.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #1-Ubuntu SMP Mon Feb 12 16:44:14 UTC 2024 (Ubuntu 6.8.0-1001.1-aws 6.8.0-rc3)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-1001-aws_6.8.0-1001.1_amd64.json.xz"
  ],
@@ -27808,6 +27952,9 @@
  "Linux version 6.8.0-1011-oracle (buildd@lcy02-amd64-010) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.2.0-23ubuntu4) 13.2.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #11-Ubuntu SMP Thu Aug  8 19:52:58 UTC 2024 (Ubuntu 6.8.0-1011.11-oracle 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-1011-oracle_6.8.0-1011.11_amd64.json.xz"
  ],
+ "Linux version 6.8.0-1011-vmware (buildd@lcy02-amd64-054) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #11-Ubuntu SMP PREEMPT_DYNAMIC Thu Nov 12 23:10:02 UTC 2026 (Ubuntu 6.8.0-1011.11-vmware 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1011-vmware_6.8.0-1011.11_amd64.json.xz"
+ ],
  "Linux version 6.8.0-1012-aws (buildd@lcy02-amd64-078) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.2.0-23ubuntu4) 13.2.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #13-Ubuntu SMP Mon Jul 15 13:40:27 UTC 2024 (Ubuntu 6.8.0-1012.13-aws 6.8.8)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-1012-aws_6.8.0-1012.13_amd64.json.xz"
  ],
@@ -27996,6 +28143,9 @@
  ],
  "Linux version 6.8.0-1015-oracle (buildd@lcy02-amd64-109) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.2.0-23ubuntu4) 13.2.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #16-Ubuntu SMP Thu Oct 10 19:04:01 UTC 2024 (Ubuntu 6.8.0-1015.16-oracle 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-1015-oracle_6.8.0-1015.16_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1015-vmware (buildd@lcy02-amd64-009) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #15-Ubuntu SMP PREEMPT_DYNAMIC Fri Dec 11 16:40:26 UTC 2026 (Ubuntu 6.8.0-1015.15-vmware 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1015-vmware_6.8.0-1015.15_amd64.json.xz"
  ],
  "Linux version 6.8.0-1016-aws (buildd@lcy02-amd64-084) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #17~22.04.2-Ubuntu SMP Thu Sep 26 17:15:56 UTC 2024 (Ubuntu 6.8.0-1016.17~22.04.2-aws 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-1016-aws_6.8.0-1016.17.22.04.2_amd64.json.xz"
@@ -29644,6 +29794,9 @@
  "Linux version 6.8.0-1054-gke (buildd@lcy02-amd64-034) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #60-Ubuntu SMP Thu May  7 16:28:43 UTC 2026 (Ubuntu 6.8.0-1054.60-gke 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-1054-gke_6.8.0-1054.60_amd64.json.xz"
  ],
+ "Linux version 6.8.0-1054-gkeop (buildd@lcy02-amd64-102) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #58-Ubuntu SMP PREEMPT_DYNAMIC Thu Nov 12 22:36:35 UTC 2026 (Ubuntu 6.8.0-1054.58-gkeop 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1054-gkeop_6.8.0-1054.58_amd64.json.xz"
+ ],
  "Linux version 6.8.0-1054-ibm (buildd@lcy02-amd64-037) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #55~22.04.1-Ubuntu SMP Thu Apr 30 04:26:23 UTC 2026 (Ubuntu 6.8.0-1054.55~22.04.1-ibm 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-1054-ibm_6.8.0-1054.55.22.04.1_amd64.json.xz"
  ],
@@ -29718,6 +29871,9 @@
  ],
  "Linux version 6.8.0-1057-gcp (buildd@lcy02-amd64-063) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #60-Ubuntu SMP Fri Apr 24 16:46:36 UTC 2026 (Ubuntu 6.8.0-1057.60-gcp 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1057-gcp_6.8.0-1057.60_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1057-gkeop (buildd@lcy02-amd64-052) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #61-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  3 12:45:26 UTC 2026 (Ubuntu 6.8.0-1057.61-gkeop 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1057-gkeop_6.8.0-1057.61_amd64.json.xz"
  ],
  "Linux version 6.8.0-1057-ibm (buildd@lcy02-amd64-033) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #58~22.04.1-Ubuntu SMP Tue May 26 21:08:25 UTC 2026 (Ubuntu 6.8.0-1057.58~22.04.1-ibm 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1057-ibm_6.8.0-1057.58.22.04.1_amd64.json.xz"
@@ -29817,6 +29973,9 @@
  ],
  "Linux version 6.8.0-1060-gke (buildd@lcy02-amd64-073) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #68-Ubuntu SMP Mon Jul 20 21:59:09 UTC 2026 (Ubuntu 6.8.0-1060.68-gke 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1060-gke_6.8.0-1060.68_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1060-gkeop (buildd@lcy02-amd64-051) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #64-Ubuntu SMP PREEMPT_DYNAMIC Fri Dec 11 17:57:35 UTC 2026 (Ubuntu 6.8.0-1060.64-gkeop 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1060-gkeop_6.8.0-1060.64_amd64.json.xz"
  ],
  "Linux version 6.8.0-1060-ibm (buildd@lcy02-amd64-081) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #61-Ubuntu SMP Mon Jun 29 11:21:26 UTC 2026 (Ubuntu 6.8.0-1060.61-ibm 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1060-ibm_6.8.0-1060.61_amd64.json.xz"
@@ -30127,6 +30286,21 @@
  "Linux version 6.8.0-1068-gke (buildd@lcy02-amd64-064) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #77-Ubuntu SMP Wed Oct 28 20:31:21 UTC 2026 (Ubuntu 6.8.0-1068.77-gke 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1068-gke_6.8.0-1068.77_amd64.json.xz"
  ],
+ "Linux version 6.8.0-1068-nvidia (buildd@lcy02-amd64-010) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #71-Ubuntu SMP PREEMPT_DYNAMIC Sat Nov 14 03:32:54 UTC 2026 (Ubuntu 6.8.0-1068.71-nvidia 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1068-nvidia_6.8.0-1068.71_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1068-nvidia (buildd@lcy02-amd64-044) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #71~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Sun Nov 15 20:00:29 UTC 2 (Ubuntu 6.8.0-1068.71~22.04.1-nvidia 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1068-nvidia_6.8.0-1068.71.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1068-nvidia-lowlatency (buildd@lcy02-amd64-093) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #71.1-Ubuntu SMP PREEMPT_DYNAMIC Sun Nov 15 20:11:44 UTC 2026 (Ubuntu 6.8.0-1068.71.1-nvidia-lowlatency 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1068-nvidia-lowlatency_6.8.0-1068.71.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1068-oracle (buildd@lcy02-amd64-053) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #72-Ubuntu SMP Wed Nov 11 07:13:57 UTC 2026 (Ubuntu 6.8.0-1068.72-oracle 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1068-oracle_6.8.0-1068.72_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1068-oracle (buildd@lcy02-amd64-077) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #72~22.04.1-Ubuntu SMP Fri Nov 13 21:47:40 UTC 2026 (Ubuntu 6.8.0-1068.72~22.04.1-oracle 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1068-oracle_6.8.0-1068.72.22.04.1_amd64.json.xz"
+ ],
  "Linux version 6.8.0-1069-aws (buildd@lcy02-amd64-003) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #74-Ubuntu SMP Wed Oct 28 15:56:39 UTC 2026 (Ubuntu 6.8.0-1069.74-aws 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1069-aws_6.8.0-1069.74_amd64.json.xz"
  ],
@@ -30148,11 +30322,20 @@
  "Linux version 6.8.0-1069-gcp (buildd@lcy02-amd64-094) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #77-Ubuntu SMP Tue Sep 15 17:21:20 UTC 2026 (Ubuntu 6.8.0-1069.77-gcp 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-1069-gcp_6.8.0-1069.77_amd64.json.xz"
  ],
+ "Linux version 6.8.0-1069-gke (buildd@lcy02-amd64-092) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #78-Ubuntu SMP Thu Nov 12 22:48:08 UTC 2026 (Ubuntu 6.8.0-1069.78-gke 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1069-gke_6.8.0-1069.78_amd64.json.xz"
+ ],
  "Linux version 6.8.0-1069-ibm (buildd@lcy02-amd64-050) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #70~22.04.1-Ubuntu SMP Fri Oct 30 20:42:40 UTC 2026 (Ubuntu 6.8.0-1069.70~22.04.1-ibm 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1069-ibm_6.8.0-1069.70.22.04.1_amd64.json.xz"
  ],
  "Linux version 6.8.0-1069-ibm (buildd@lcy02-amd64-100) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #70-Ubuntu SMP Tue Oct 27 19:59:35 UTC 2026 (Ubuntu 6.8.0-1069.70-ibm 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1069-ibm_6.8.0-1069.70_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1070-aws (buildd@lcy02-amd64-090) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #76-Ubuntu SMP Thu Nov 12 22:11:59 UTC 2026 (Ubuntu 6.8.0-1070.76-aws 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1070-aws_6.8.0-1070.76_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1070-aws (buildd@lcy02-amd64-110) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #76~22.04.1-Ubuntu SMP Fri Nov 13 14:27:49 UTC 2026 (Ubuntu 6.8.0-1070.76~22.04.1-aws 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1070-aws_6.8.0-1070.76.22.04.1_amd64.json.xz"
  ],
  "Linux version 6.8.0-1070-azure (buildd@lcy02-amd64-009) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #78~22.04.1-Ubuntu SMP Thu Sep 24 18:46:45 UTC 2026 (Ubuntu 6.8.0-1070.78~22.04.1-azure 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-1070-azure_6.8.0-1070.78.22.04.1_amd64.json.xz"
@@ -30165,6 +30348,21 @@
  ],
  "Linux version 6.8.0-1070-gcp (buildd@lcy02-amd64-055) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #78-Ubuntu SMP Thu Sep 17 15:14:11 UTC 2026 (Ubuntu 6.8.0-1070.78-gcp 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1070-gcp_6.8.0-1070.78_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1070-ibm (buildd@lcy02-amd64-001) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #71-Ubuntu SMP Thu Nov 12 22:40:06 UTC 2026 (Ubuntu 6.8.0-1070.71-ibm 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1070-ibm_6.8.0-1070.71_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1070-ibm (buildd@lcy02-amd64-019) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #71~22.04.1-Ubuntu SMP Fri Nov 13 18:00:17 UTC 2026 (Ubuntu 6.8.0-1070.71~22.04.1-ibm 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1070-ibm_6.8.0-1070.71.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1070-nvidia (buildd@lcy02-amd64-033) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #74~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  3 01:13:28 UTC 2 (Ubuntu 6.8.0-1070.74~22.04.1-nvidia 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1070-nvidia_6.8.0-1070.74.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1070-nvidia (buildd@lcy02-amd64-109) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #74-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  3 00:12:06 UTC 2026 (Ubuntu 6.8.0-1070.74-nvidia 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1070-nvidia_6.8.0-1070.74_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1070-nvidia-lowlatency (buildd@lcy02-amd64-101) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #74.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  3 01:06:45 UTC 2026 (Ubuntu 6.8.0-1070.74.1-nvidia-lowlatency 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1070-nvidia-lowlatency_6.8.0-1070.74.1_amd64.json.xz"
  ],
  "Linux version 6.8.0-1071-azure (buildd@lcy02-amd64-110) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #79-Ubuntu SMP Tue Sep 29 14:31:16 UTC 2026 (Ubuntu 6.8.0-1071.79-azure 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-1071-azure_6.8.0-1071.79_amd64.json.xz"
@@ -30184,6 +30382,27 @@
  "Linux version 6.8.0-1071-gcp (buildd@lcy02-amd64-119) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #79-Ubuntu SMP Wed Sep 30 13:21:49 UTC 2026 (Ubuntu 6.8.0-1071.79-gcp 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0/Ubuntu_6.8.0-1071-gcp_6.8.0-1071.79_amd64.json.xz"
  ],
+ "Linux version 6.8.0-1071-oracle (buildd@lcy02-amd64-058) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #75-Ubuntu SMP Thu Dec  3 15:23:13 UTC 2026 (Ubuntu 6.8.0-1071.75-oracle 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1071-oracle_6.8.0-1071.75_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1071-oracle (buildd@lcy02-amd64-086) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #75~22.04.1-Ubuntu SMP Thu Dec  3 12:19:41 UTC 2026 (Ubuntu 6.8.0-1071.75~22.04.1-oracle 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1071-oracle_6.8.0-1071.75.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1072-azure-fde (buildd@lcy02-amd64-053) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #79~22.04.1-Ubuntu SMP Mon Nov 16 23:23:57 UTC 2026 (Ubuntu 6.8.0-1072.79~22.04.1-azure-fde 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1072-azure-fde_6.8.0-1072.79.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1072-azure-fde (buildd@lcy02-amd64-061) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #79-Ubuntu SMP Fri Nov 13 02:43:17 UTC 2026 (Ubuntu 6.8.0-1072.79-azure-fde 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1072-azure-fde_6.8.0-1072.79_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1072-gke (buildd@lcy02-amd64-044) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #82-Ubuntu SMP Thu Dec  3 12:09:08 UTC 2026 (Ubuntu 6.8.0-1072.82-gke 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1072-gke_6.8.0-1072.82_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1073-aws (buildd@lcy02-amd64-012) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #79~22.04.1-Ubuntu SMP Thu Dec  3 00:34:50 UTC 2026 (Ubuntu 6.8.0-1073.79~22.04.1-aws 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1073-aws_6.8.0-1073.79.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1073-aws (buildd@lcy02-amd64-077) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #79-Ubuntu SMP Thu Dec  3 00:14:39 UTC 2026 (Ubuntu 6.8.0-1073.79-aws 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1073-aws_6.8.0-1073.79_amd64.json.xz"
+ ],
  "Linux version 6.8.0-1073-azure (buildd@lcy02-amd64-031) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #82~22.04.1-Ubuntu SMP Tue Oct 27 22:13:07 UTC 2026 (Ubuntu 6.8.0-1073.82~22.04.1-azure 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1073-azure_6.8.0-1073.82.22.04.1_amd64.json.xz"
  ],
@@ -30195,6 +30414,90 @@
  ],
  "Linux version 6.8.0-1073-gcp (buildd@lcy02-amd64-101) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #81-Ubuntu SMP Thu Oct 29 21:51:42 UTC 2026 (Ubuntu 6.8.0-1073.81-gcp 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1073-gcp_6.8.0-1073.81_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1073-ibm (buildd@lcy02-amd64-008) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #74~22.04.1-Ubuntu SMP Thu Dec  3 12:54:22 UTC 2026 (Ubuntu 6.8.0-1073.74~22.04.1-ibm 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1073-ibm_6.8.0-1073.74.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1073-ibm (buildd@lcy02-amd64-057) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #74-Ubuntu SMP Thu Dec  3 12:34:05 UTC 2026 (Ubuntu 6.8.0-1073.74-ibm 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1073-ibm_6.8.0-1073.74_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1073-nvidia (buildd@lcy02-amd64-082) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #78-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec 10 21:29:51 UTC 2026 (Ubuntu 6.8.0-1073.78-nvidia 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1073-nvidia_6.8.0-1073.78_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1073-nvidia (buildd@lcy02-amd64-090) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #77~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec 10 12:25:26 UTC 2 (Ubuntu 6.8.0-1073.77~22.04.1-nvidia 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1073-nvidia_6.8.0-1073.77.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1073-nvidia-lowlatency (buildd@lcy02-amd64-029) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #78.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Dec 11 10:05:00 UTC 2026 (Ubuntu 6.8.0-1073.78.1-nvidia-lowlatency 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1073-nvidia-lowlatency_6.8.0-1073.78.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1074-azure (buildd@lcy02-amd64-020) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #83-Ubuntu SMP Fri Nov 13 01:21:39 UTC 2026 (Ubuntu 6.8.0-1074.83-azure 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1074-azure_6.8.0-1074.83_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1074-azure (buildd@lcy02-amd64-112) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #83~22.04.1-Ubuntu SMP Mon Nov 16 22:13:06 UTC 2026 (Ubuntu 6.8.0-1074.83~22.04.1-azure 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1074-azure_6.8.0-1074.83.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1074-gcp (buildd@lcy02-amd64-051) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #82-Ubuntu SMP Thu Nov 12 22:26:14 UTC 2026 (Ubuntu 6.8.0-1074.82-gcp 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1074-gcp_6.8.0-1074.82_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1074-gcp (buildd@lcy02-amd64-067) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #82~22.04.1-Ubuntu SMP Fri Nov 13 17:59:02 UTC 2026 (Ubuntu 6.8.0-1074.82~22.04.1-gcp 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1074-gcp_6.8.0-1074.82.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1074-oracle (buildd@lcy02-amd64-009) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #78-Ubuntu SMP Thu Dec 10 08:13:04 UTC 2026 (Ubuntu 6.8.0-1074.78-oracle 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1074-oracle_6.8.0-1074.78_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1074-oracle (buildd@lcy02-amd64-084) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #78~22.04.1-Ubuntu SMP Fri Dec 11 00:27:48 UTC 2026 (Ubuntu 6.8.0-1074.78~22.04.1-oracle 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1074-oracle_6.8.0-1074.78.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1075-azure-fde (buildd@lcy02-amd64-047) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #82-Ubuntu SMP Thu Dec  3 01:05:34 UTC 2026 (Ubuntu 6.8.0-1075.82-azure-fde 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1075-azure-fde_6.8.0-1075.82_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1075-azure-fde (buildd@lcy02-amd64-085) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #82~22.04.1-Ubuntu SMP Thu Dec  3 01:24:47 UTC 2026 (Ubuntu 6.8.0-1075.82~22.04.1-azure-fde 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1075-azure-fde_6.8.0-1075.82.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1075-gke (buildd@lcy02-amd64-010) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #85-Ubuntu SMP Sat Dec 12 08:52:12 UTC 2026 (Ubuntu 6.8.0-1075.85-gke 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1075-gke_6.8.0-1075.85_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1076-aws (buildd@lcy02-amd64-038) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #82-Ubuntu SMP Fri Dec 11 01:30:41 UTC 2026 (Ubuntu 6.8.0-1076.82-aws 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1076-aws_6.8.0-1076.82_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1076-aws (buildd@lcy02-amd64-085) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #82~22.04.1-Ubuntu SMP Fri Dec 11 11:56:31 UTC 2026 (Ubuntu 6.8.0-1076.82~22.04.1-aws 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1076-aws_6.8.0-1076.82.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1076-azure-fde (buildd@lcy02-amd64-010) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.4) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #83~22.04.1-Ubuntu SMP Sat Dec 12 04:32:09 UTC 2026 (Ubuntu 6.8.0-1076.83~22.04.1-azure-fde 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1076-azure-fde_6.8.0-1076.83.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1076-azure-fde (buildd@lcy02-amd64-075) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #83-Ubuntu SMP Sat Dec 12 03:52:18 UTC 2026 (Ubuntu 6.8.0-1076.83-azure-fde 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1076-azure-fde_6.8.0-1076.83_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1076-ibm (buildd@lcy02-amd64-021) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.4) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #77~22.04.1-Ubuntu SMP Fri Dec 11 20:41:13 UTC 2026 (Ubuntu 6.8.0-1076.77~22.04.1-ibm 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1076-ibm_6.8.0-1076.77.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1076-ibm (buildd@lcy02-amd64-092) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #77-Ubuntu SMP Fri Dec 11 16:13:50 UTC 2026 (Ubuntu 6.8.0-1076.77-ibm 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1076-ibm_6.8.0-1076.77_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1077-azure (buildd@lcy02-amd64-097) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #86~22.04.1-Ubuntu SMP Thu Dec  3 01:05:53 UTC 2026 (Ubuntu 6.8.0-1077.86~22.04.1-azure 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1077-azure_6.8.0-1077.86.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1077-azure (buildd@lcy02-amd64-120) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #86-Ubuntu SMP Fri Dec  4 15:39:50 UTC 2026 (Ubuntu 6.8.0-1077.86-azure 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1077-azure_6.8.0-1077.86_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1077-gcp (buildd@lcy02-amd64-030) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #85~22.04.1-Ubuntu SMP Thu Dec  3 11:18:07 UTC 2026 (Ubuntu 6.8.0-1077.85~22.04.1-gcp 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1077-gcp_6.8.0-1077.85.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1077-gcp (buildd@lcy02-amd64-095) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #85-Ubuntu SMP Thu Dec  3 11:15:08 UTC 2026 (Ubuntu 6.8.0-1077.85-gcp 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1077-gcp_6.8.0-1077.85_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1078-azure (buildd@lcy02-amd64-046) (x86_64-linux-gnu-gcc-11 (Ubuntu 11.4.0-1ubuntu1~22.04.4) 11.4.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #87~22.04.1-Ubuntu SMP Sat Dec 12 04:34:41 UTC 2026 (Ubuntu 6.8.0-1078.87~22.04.1-azure 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1078-azure_6.8.0-1078.87.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1078-azure (buildd@lcy02-amd64-089) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #87-Ubuntu SMP Sat Dec 12 02:33:16 UTC 2026 (Ubuntu 6.8.0-1078.87-azure 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1078-azure_6.8.0-1078.87_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1081-gcp (buildd@lcy02-amd64-003) (x86_64-linux-gnu-gcc-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0, GNU ld (GNU Binutils for Ubuntu) 2.38) #88~22.04.1-Ubuntu SMP Fri Dec 11 01:34:23 UTC 2026 (Ubuntu 6.8.0-1081.88~22.04.1-gcp 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1081-gcp_6.8.0-1081.88.22.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.8.0-1081-gcp (buildd@lcy02-amd64-077) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #88-Ubuntu SMP Thu Dec 10 12:59:05 UTC 2026 (Ubuntu 6.8.0-1081.88-gcp 6.8.12)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.0-2/Ubuntu_6.8.0-1081-gcp_6.8.0-1081.88_amd64.json.xz"
  ],
  "Linux version 6.8.1-1015-realtime (buildd@lcy02-amd64-020) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #16-Ubuntu SMP PREEMPT_RT Wed Jan 15 21:03:54 UTC 2025 (Ubuntu 6.8.1-1015.16-realtime 6.8.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.8.1/Ubuntu_6.8.1-1015-realtime_6.8.1-1015.16_amd64.json.xz"
@@ -34300,6 +34603,12 @@
  "Linux version 6.17.0-40-generic (buildd@lcy02-amd64-067) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #40~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Jun 23 16:48:12 UTC 2 (Ubuntu 6.17.0-40.40~24.04.1-generic 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-40-generic_6.17.0-40.40.24.04.1_amd64.json.xz"
  ],
+ "Linux version 6.17.0-40-generic (buildd@lcy02-amd64-101) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #40-Ubuntu SMP PREEMPT_DYNAMIC Fri Jun 19 16:42:13 UTC 2026 (Ubuntu 6.17.0-40.40-generic 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-40-generic_6.17.0-40.40_amd64.json.xz"
+ ],
+ "Linux version 6.17.0-41-generic (buildd@lcy02-amd64-047) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #41-Ubuntu SMP PREEMPT_DYNAMIC Sat Jun 20 18:01:40 UTC 2026 (Ubuntu 6.17.0-41.41-generic 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-41-generic_6.17.0-41.41_amd64.json.xz"
+ ],
  "Linux version 6.17.0-41-generic (buildd@lcy02-amd64-105) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #41~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Jun 30 17:48:21 UTC 2 (Ubuntu 6.17.0-41.41~24.04.1-generic 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-41-generic_6.17.0-41.41.24.04.1_amd64.json.xz"
  ],
@@ -34732,6 +35041,9 @@
  "Linux version 6.17.0-1015-azure (buildd@lcy02-amd64-031) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #15-Ubuntu SMP Wed May  6 17:52:55 UTC 2026 (Ubuntu 6.17.0-1015.15-azure 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1015-azure_6.17.0-1015.15_amd64.json.xz"
  ],
+ "Linux version 6.17.0-1015-azure-fde (buildd@lcy02-amd64-067) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #15-Ubuntu SMP Thu May 28 16:37:13 UTC 2026 (Ubuntu 6.17.0-1015.15-azure-fde 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1015-azure-fde_6.17.0-1015.15_amd64.json.xz"
+ ],
  "Linux version 6.17.0-1015-azure-fde (buildd@lcy02-amd64-098) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #15~24.04.1-Ubuntu SMP Thu May 28 16:49:39 UTC 2026 (Ubuntu 6.17.0-1015.15~24.04.1-azure-fde 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1015-azure-fde_6.17.0-1015.15.24.04.1_amd64.json.xz"
  ],
@@ -34743,6 +35055,12 @@
  ],
  "Linux version 6.17.0-1015-nvidia (buildd@lcy02-amd64-041) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #15-Ubuntu SMP PREEMPT_DYNAMIC Wed Apr  1 23:17:08 UTC 2026 (Ubuntu 6.17.0-1015.15-nvidia 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1015-nvidia_6.17.0-1015.15_amd64.json.xz"
+ ],
+ "Linux version 6.17.0-1015-realtime (buildd@lcy02-amd64-060) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #17-Ubuntu SMP PREEMPT_RT Tue Jun  2 20:45:41 UTC 2026 (Ubuntu 6.17.0-1015.17-realtime 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1015-realtime_6.17.0-1015.17_amd64.json.xz"
+ ],
+ "Linux version 6.17.0-1016-azure-fde (buildd@lcy02-amd64-026) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #16-Ubuntu SMP Tue Jun  2 17:22:19 UTC 2026 (Ubuntu 6.17.0-1016.16-azure-fde 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1016-azure-fde_6.17.0-1016.16_amd64.json.xz"
  ],
  "Linux version 6.17.0-1016-azure-fde (buildd@lcy02-amd64-108) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #16~24.04.1-Ubuntu SMP Tue Jun  2 21:56:35 UTC 2026 (Ubuntu 6.17.0-1016.16~24.04.1-azure-fde 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1016-azure-fde_6.17.0-1016.16.24.04.1_amd64.json.xz"
@@ -34774,6 +35092,9 @@
  "Linux version 6.17.0-1017-azure (buildd@lcy02-amd64-110) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #17-Ubuntu SMP Wed May 27 19:47:10 UTC 2026 (Ubuntu 6.17.0-1017.17-azure 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1017-azure_6.17.0-1017.17_amd64.json.xz"
  ],
+ "Linux version 6.17.0-1017-azure-fde (buildd@lcy02-amd64-050) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #17-Ubuntu SMP Fri Jun 19 20:04:16 UTC 2026 (Ubuntu 6.17.0-1017.17-azure-fde 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1017-azure-fde_6.17.0-1017.17_amd64.json.xz"
+ ],
  "Linux version 6.17.0-1017-azure-fde (buildd@lcy02-amd64-072) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #17~24.04.1-Ubuntu SMP Fri Jun 19 20:55:25 UTC 2026 (Ubuntu 6.17.0-1017.17~24.04.1-azure-fde 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1017-azure-fde_6.17.0-1017.17.24.04.1_amd64.json.xz"
  ],
@@ -34783,11 +35104,26 @@
  "Linux version 6.17.0-1017-oem (buildd@lcy02-amd64-003) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #17-Ubuntu SMP PREEMPT_DYNAMIC Fri Mar 27 13:48:03 UTC 2026 (Ubuntu 6.17.0-1017.17-oem 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1017-oem_6.17.0-1017.17_amd64.json.xz"
  ],
+ "Linux version 6.17.0-1017-oracle (buildd@lcy02-amd64-009) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #17-Ubuntu SMP Fri Jun  5 08:13:16 UTC 2026 (Ubuntu 6.17.0-1017.17-oracle 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1017-oracle_6.17.0-1017.17_amd64.json.xz"
+ ],
+ "Linux version 6.17.0-1017-realtime (buildd@lcy02-amd64-042) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #19-Ubuntu SMP PREEMPT_RT Mon Jun 22 09:30:36 UTC 2026 (Ubuntu 6.17.0-1017.19-realtime 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1017-realtime_6.17.0-1017.19_amd64.json.xz"
+ ],
+ "Linux version 6.17.0-1018-aws (buildd@lcy02-amd64-064) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #18-Ubuntu SMP Fri Jun  5 20:20:50 UTC 2026 (Ubuntu 6.17.0-1018.18-aws 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1018-aws_6.17.0-1018.18_amd64.json.xz"
+ ],
  "Linux version 6.17.0-1018-azure (buildd@lcy02-amd64-096) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #18~24.04.1-Ubuntu SMP Thu May 28 16:39:11 UTC 2026 (Ubuntu 6.17.0-1018.18~24.04.1-azure 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1018-azure_6.17.0-1018.18.24.04.1_amd64.json.xz"
  ],
+ "Linux version 6.17.0-1018-azure (buildd@lcy02-amd64-113) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #18-Ubuntu SMP Thu May 28 16:24:13 UTC 2026 (Ubuntu 6.17.0-1018.18-azure 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1018-azure_6.17.0-1018.18_amd64.json.xz"
+ ],
  "Linux version 6.17.0-1018-azure-fde (buildd@lcy02-amd64-107) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #18~24.04.1-Ubuntu SMP Mon Jul  6 22:24:09 UTC 2026 (Ubuntu 6.17.0-1018.18~24.04.1-azure-fde 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1018-azure-fde_6.17.0-1018.18.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.17.0-1018-azure-fde (buildd@lcy02-amd64-111) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #18-Ubuntu SMP Wed Jul  1 21:43:13 UTC 2026 (Ubuntu 6.17.0-1018.18-azure-fde 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1018-azure-fde_6.17.0-1018.18_amd64.json.xz"
  ],
  "Linux version 6.17.0-1018-gcp (buildd@lcy02-amd64-043) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #19-Ubuntu SMP Wed May 27 08:07:35 UTC 2026 (Ubuntu 6.17.0-1018.19-gcp 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1018-gcp_6.17.0-1018.19_amd64.json.xz"
@@ -34801,14 +35137,29 @@
  "Linux version 6.17.0-1018-oem (buildd@lcy02-amd64-097) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #18-Ubuntu SMP PREEMPT_DYNAMIC Tue Apr  7 10:49:55 UTC 2026 (Ubuntu 6.17.0-1018.18-oem 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1018-oem_6.17.0-1018.18_amd64.json.xz"
  ],
+ "Linux version 6.17.0-1018-oracle (buildd@lcy02-amd64-062) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #18-Ubuntu SMP Fri Jun 19 21:26:58 UTC 2026 (Ubuntu 6.17.0-1018.18-oracle 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1018-oracle_6.17.0-1018.18_amd64.json.xz"
+ ],
  "Linux version 6.17.0-1018-oracle (buildd@lcy02-amd64-108) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #18~24.04.1-Ubuntu SMP Mon Jun 22 18:35:24 UTC 2026 (Ubuntu 6.17.0-1018.18~24.04.1-oracle 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1018-oracle_6.17.0-1018.18.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.17.0-1018-realtime (buildd@lcy02-amd64-118) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #20-Ubuntu SMP PREEMPT_RT Thu Jul  9 20:55:12 UTC 2026 (Ubuntu 6.17.0-1018.20-realtime 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1018-realtime_6.17.0-1018.20_amd64.json.xz"
  ],
  "Linux version 6.17.0-1019-aws (buildd@lcy02-amd64-070) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #19~24.04.1-Ubuntu SMP Tue Jun 23 18:53:06 UTC 2026 (Ubuntu 6.17.0-1019.19~24.04.1-aws 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1019-aws_6.17.0-1019.19.24.04.1_amd64.json.xz"
  ],
+ "Linux version 6.17.0-1019-aws (buildd@lcy02-amd64-098) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #19-Ubuntu SMP Fri Jun 19 19:32:03 UTC 2026 (Ubuntu 6.17.0-1019.19-aws 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1019-aws_6.17.0-1019.19_amd64.json.xz"
+ ],
  "Linux version 6.17.0-1019-azure (buildd@lcy02-amd64-068) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #19~24.04.1-Ubuntu SMP Tue Jun  2 20:15:17 UTC 2026 (Ubuntu 6.17.0-1019.19~24.04.1-azure 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1019-azure_6.17.0-1019.19.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.17.0-1019-azure (buildd@lcy02-amd64-075) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #19-Ubuntu SMP Mon Jun  1 15:28:46 UTC 2026 (Ubuntu 6.17.0-1019.19-azure 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1019-azure_6.17.0-1019.19_amd64.json.xz"
+ ],
+ "Linux version 6.17.0-1019-gcp (buildd@lcy02-amd64-082) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #21-Ubuntu SMP Tue Jun  2 05:38:43 UTC 2026 (Ubuntu 6.17.0-1019.21-gcp 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1019-gcp_6.17.0-1019.21_amd64.json.xz"
  ],
  "Linux version 6.17.0-1019-nvidia (buildd@lcy02-amd64-052) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #19-Ubuntu SMP PREEMPT_DYNAMIC Thu May 21 23:57:58 UTC 2026 (Ubuntu 6.17.0-1019.19-nvidia 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1019-nvidia_6.17.0-1019.19_amd64.json.xz"
@@ -34816,11 +35167,20 @@
  "Linux version 6.17.0-1019-oracle (buildd@lcy02-amd64-094) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #19~24.04.3-Ubuntu SMP Thu Jul 16 17:39:35 UTC 2026 (Ubuntu 6.17.0-1019.19~24.04.3-oracle 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1019-oracle_6.17.0-1019.19.24.04.3_amd64.json.xz"
  ],
+ "Linux version 6.17.0-1020-aws (buildd@lcy02-amd64-055) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #20-Ubuntu SMP Thu Jul  9 21:38:11 UTC 2026 (Ubuntu 6.17.0-1020.20-aws 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1020-aws_6.17.0-1020.20_amd64.json.xz"
+ ],
  "Linux version 6.17.0-1020-aws (buildd@lcy02-amd64-080) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #20~24.04.1-Ubuntu SMP Mon Jul 13 20:40:21 UTC 2026 (Ubuntu 6.17.0-1020.20~24.04.1-aws 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1020-aws_6.17.0-1020.20.24.04.1_amd64.json.xz"
  ],
+ "Linux version 6.17.0-1020-azure (buildd@lcy02-amd64-017) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #20-Ubuntu SMP Fri Jun 19 19:15:35 UTC 2026 (Ubuntu 6.17.0-1020.20-azure 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1020-azure_6.17.0-1020.20_amd64.json.xz"
+ ],
  "Linux version 6.17.0-1020-azure (buildd@lcy02-amd64-093) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #20~24.04.1-Ubuntu SMP Fri Jun 19 20:09:14 UTC 2026 (Ubuntu 6.17.0-1020.20~24.04.1-azure 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1020-azure_6.17.0-1020.20.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.17.0-1020-gcp (buildd@lcy02-amd64-012) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #22-Ubuntu SMP Fri Jun 19 20:22:13 UTC 2026 (Ubuntu 6.17.0-1020.22-gcp 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1020-gcp_6.17.0-1020.22_amd64.json.xz"
  ],
  "Linux version 6.17.0-1020-gcp (buildd@lcy02-amd64-094) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #22~24.04.1-Ubuntu SMP Mon Jun 22 20:24:13 UTC 2026 (Ubuntu 6.17.0-1020.22~24.04.1-gcp 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1020-gcp_6.17.0-1020.22.24.04.1_amd64.json.xz"
@@ -34831,11 +35191,17 @@
  "Linux version 6.17.0-1020-oracle (buildd@lcy02-amd64-056) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #20-Ubuntu SMP Sat Jul 25 00:58:05 UTC 2026 (Ubuntu 6.17.0-1020.20-oracle 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1020-oracle_6.17.0-1020.20_amd64.json.xz"
  ],
+ "Linux version 6.17.0-1021-azure (buildd@lcy02-amd64-057) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #21-Ubuntu SMP Wed Jul  1 21:04:50 UTC 2026 (Ubuntu 6.17.0-1021.21-azure 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1021-azure_6.17.0-1021.21_amd64.json.xz"
+ ],
  "Linux version 6.17.0-1021-azure (buildd@lcy02-amd64-116) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #21~24.04.1-Ubuntu SMP Wed Jul  1 21:45:31 UTC 2026 (Ubuntu 6.17.0-1021.21~24.04.1-azure 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1021-azure_6.17.0-1021.21.24.04.1_amd64.json.xz"
  ],
  "Linux version 6.17.0-1021-gcp (buildd@lcy02-amd64-014) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #24~24.04.1-Ubuntu SMP Tue Jul  7 14:58:58 UTC 2026 (Ubuntu 6.17.0-1021.24~24.04.1-gcp 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1021-gcp_6.17.0-1021.24.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 6.17.0-1021-gcp (buildd@lcy02-amd64-030) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-4ubuntu4) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.45) #24-Ubuntu SMP Mon Jul  6 18:37:24 UTC 2026 (Ubuntu 6.17.0-1021.24-gcp 6.17.13)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1021-gcp_6.17.0-1021.24_amd64.json.xz"
  ],
  "Linux version 6.17.0-1021-nvidia (buildd@lcy02-amd64-009) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #21-Ubuntu SMP PREEMPT_DYNAMIC Wed May 27 19:27:31 UTC 2026 (Ubuntu 6.17.0-1021.21-nvidia 6.17.13)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-6.17.0/Ubuntu_6.17.0-1021-nvidia_6.17.0-1021.21_amd64.json.xz"
@@ -35407,6 +35773,27 @@
  "Linux version 7.0.0-44-generic (buildd@lcy02-amd64-068) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026 (Ubuntu 7.0.0-44.44-generic 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-44-generic_7.0.0-44.44_amd64.json.xz"
  ],
+ "Linux version 7.0.0-44-generic (buildd@lcy02-amd64-109) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #44~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 20:33:11 UTC 2 (Ubuntu 7.0.0-44.44~24.04.1-generic 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-44-generic_7.0.0-44.44.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-44-realtime (buildd@lcy02-amd64-117) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #44.1-Ubuntu SMP PREEMPT_RT Fri Nov 13 16:34:50 UTC 2026 (Ubuntu 7.0.0-44.44.1-realtime 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-44-realtime_7.0.0-44.44.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-48-generic (buildd@lcy02-amd64-070) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 (Ubuntu 7.0.0-48.48-generic 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-48-generic_7.0.0-48.48_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-56-generic (buildd@lcy02-amd64-058) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #56~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec 10 13:49:54 UTC 2 (Ubuntu 7.0.0-56.56~24.04.1-generic 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-56-generic_7.0.0-56.56.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-56-generic (buildd@lcy02-amd64-063) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #56-Ubuntu SMP PREEMPT_DYNAMIC Mon Dec  7 15:38:14 UTC 2026 (Ubuntu 7.0.0-56.56-generic 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-56-generic_7.0.0-56.56_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-57-generic (buildd@lcy02-amd64-102) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #57-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec 10 22:59:44 UTC 2026 (Ubuntu 7.0.0-57.57-generic 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-57-generic_7.0.0-57.57_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-61-generic (buildd@lcy02-amd64-108) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #61-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec 24 18:21:04 UTC 2026 (Ubuntu 7.0.0-61.61-generic 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-61-generic_7.0.0-61.61_amd64.json.xz"
+ ],
  "Linux version 7.0.0-1001-gke (buildd@lcy02-amd64-067) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #2-Ubuntu SMP PREEMPT Tue Jun  2 18:15:51 UTC 2026 (Ubuntu 7.0.0-1001.2-gke 7.0.6)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1001-gke_7.0.0-1001.2_amd64.json.xz"
  ],
@@ -35527,6 +35914,9 @@
  "Linux version 7.0.0-1007-oracle (buildd@lcy02-amd64-060) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #7-Ubuntu SMP PREEMPT Fri Jun 19 02:43:40 UTC 2026 (Ubuntu 7.0.0-1007.7-oracle 7.0.6)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1007-oracle_7.0.0-1007.7_amd64.json.xz"
  ],
+ "Linux version 7.0.0-1007-vmware (buildd@lcy02-amd64-019) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #7-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 19:43:11 UTC 2026 (Ubuntu 7.0.0-1007.7-vmware 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1007-vmware_7.0.0-1007.7_amd64.json.xz"
+ ],
  "Linux version 7.0.0-1008-aws (buildd@lcy02-amd64-103) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #8-Ubuntu SMP PREEMPT Fri Jun 19 00:15:35 UTC 2026 (Ubuntu 7.0.0-1008.8-aws 7.0.6)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1008-aws_7.0.0-1008.8_amd64.json.xz"
  ],
@@ -35632,6 +36022,9 @@
  "Linux version 7.0.0-1011-gcp (buildd@lcy02-amd64-099) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #11~24.04.1-Ubuntu SMP PREEMPT Tue Aug 11 20:14:48 UTC 2026 (Ubuntu 7.0.0-1011.11~24.04.1-gcp 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1011-gcp_7.0.0-1011.11.24.04.1_amd64.json.xz"
  ],
+ "Linux version 7.0.0-1011-gke (buildd@lcy02-amd64-120) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #12-Ubuntu SMP PREEMPT Fri Nov 13 17:19:48 UTC 2026 (Ubuntu 7.0.0-1011.12-gke 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1011-gke_7.0.0-1011.12_amd64.json.xz"
+ ],
  "Linux version 7.0.0-1011-ibm (buildd@lcy02-amd64-015) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #11-Ubuntu SMP PREEMPT Tue Jul 21 14:19:44 UTC 2026 (Ubuntu 7.0.0-1011.11-ibm 7.0.12)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1011-ibm_7.0.0-1011.11_amd64.json.xz"
  ],
@@ -35643,6 +36036,9 @@
  ],
  "Linux version 7.0.0-1011-oracle (buildd@lcy02-amd64-044) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #11~24.04.1-Ubuntu SMP PREEMPT Sun Aug 23 02:13:46 UTC 2026 (Ubuntu 7.0.0-1011.11~24.04.1-oracle 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1011-oracle_7.0.0-1011.11.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1011-vmware (buildd@lcy02-amd64-054) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #11-Ubuntu SMP PREEMPT_DYNAMIC Fri Dec 11 01:24:37 UTC 2026 (Ubuntu 7.0.0-1011.11-vmware 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1011-vmware_7.0.0-1011.11_amd64.json.xz"
  ],
  "Linux version 7.0.0-1012-aws (buildd@lcy02-amd64-024) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #12~24.04.1-Ubuntu SMP PREEMPT Wed Aug 12 14:00:57 UTC 2026 (Ubuntu 7.0.0-1012.12~24.04.1-aws 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1012-aws_7.0.0-1012.12.24.04.1_amd64.json.xz"
@@ -35718,6 +36114,9 @@
  ],
  "Linux version 7.0.0-1014-gcp (buildd@lcy02-amd64-091) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #14~24.04.1-Ubuntu SMP PREEMPT Thu Sep 17 19:52:35 UTC 2026 (Ubuntu 7.0.0-1014.14~24.04.1-gcp 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1014-gcp_7.0.0-1014.14.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1014-gke (buildd@lcy02-amd64-046) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #15-Ubuntu SMP PREEMPT Wed Dec  2 17:00:25 UTC 2026 (Ubuntu 7.0.0-1014.15-gke 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1014-gke_7.0.0-1014.15_amd64.json.xz"
  ],
  "Linux version 7.0.0-1014-ibm (buildd@lcy02-amd64-094) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #14-Ubuntu SMP PREEMPT Thu Sep 10 20:35:57 UTC 2026 (Ubuntu 7.0.0-1014.14-ibm 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1014-ibm_7.0.0-1014.14_amd64.json.xz"
@@ -35815,6 +36214,9 @@
  "Linux version 7.0.0-1017-gcp (buildd@lcy02-amd64-107) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #19-Ubuntu SMP PREEMPT Wed Oct 28 19:54:07 UTC 2026 (Ubuntu 7.0.0-1017.19-gcp 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1017-gcp_7.0.0-1017.19_amd64.json.xz"
  ],
+ "Linux version 7.0.0-1017-gke (buildd@lcy02-amd64-056) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #18-Ubuntu SMP PREEMPT Fri Dec 11 00:57:33 UTC 2026 (Ubuntu 7.0.0-1017.18-gke 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1017-gke_7.0.0-1017.18_amd64.json.xz"
+ ],
  "Linux version 7.0.0-1017-ibm (buildd@lcy02-amd64-096) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #17-Ubuntu SMP PREEMPT Mon Oct 19 07:09:33 UTC 2026 (Ubuntu 7.0.0-1017.17-ibm 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1017-ibm_7.0.0-1017.17_amd64.json.xz"
  ],
@@ -35823,6 +36225,18 @@
  ],
  "Linux version 7.0.0-1017-oem (buildd@lcy02-amd64-010) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #17-Ubuntu SMP PREEMPT_DYNAMIC Tue Oct 20 09:36:01 UTC 2026 (Ubuntu 7.0.0-1017.17-oem 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1017-oem_7.0.0-1017.17_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1017-oracle (buildd@lcy02-amd64-068) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #21~24.04.1-Ubuntu SMP PREEMPT Mon Nov 16 17:04:12 UTC 2026 (Ubuntu 7.0.0-1017.21~24.04.1-oracle 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1017-oracle_7.0.0-1017.21.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1017-oracle (buildd@lcy02-amd64-079) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #21-Ubuntu SMP PREEMPT Fri Nov 13 02:38:09 UTC 2026 (Ubuntu 7.0.0-1017.21-oracle 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1017-oracle_7.0.0-1017.21_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1018-aws (buildd@lcy02-amd64-083) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #19-Ubuntu SMP PREEMPT Tue Nov 10 20:30:58 UTC 2026 (Ubuntu 7.0.0-1018.19-aws 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1018-aws_7.0.0-1018.19_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1018-aws (buildd@lcy02-amd64-118) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #19~24.04.1-Ubuntu SMP PREEMPT Thu Nov 12 17:17:32 UTC 2026 (Ubuntu 7.0.0-1018.19~24.04.1-aws 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1018-aws_7.0.0-1018.19.24.04.1_amd64.json.xz"
  ],
  "Linux version 7.0.0-1018-azure (buildd@lcy02-amd64-038) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #18-Ubuntu SMP PREEMPT Thu Oct  1 07:56:54 UTC 2026 (Ubuntu 7.0.0-1018.18-azure 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1018-azure_7.0.0-1018.18_amd64.json.xz"
@@ -35835,6 +36249,12 @@
  ],
  "Linux version 7.0.0-1018-azure-fde (buildd@lcy02-amd64-107) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #18~24.04.1-Ubuntu SMP PREEMPT Fri Oct  2 09:35:57 UTC 2026 (Ubuntu 7.0.0-1018.18~24.04.1-azure-fde 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1018-azure-fde_7.0.0-1018.18.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1018-gcp (buildd@lcy02-amd64-038) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #20-Ubuntu SMP PREEMPT Thu Nov 12 22:17:53 UTC 2026 (Ubuntu 7.0.0-1018.20-gcp 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1018-gcp_7.0.0-1018.20_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1018-gcp (buildd@lcy02-amd64-113) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #20~24.04.1-Ubuntu SMP PREEMPT Fri Nov 13 17:31:51 UTC 2026 (Ubuntu 7.0.0-1018.20~24.04.1-gcp 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1018-gcp_7.0.0-1018.20.24.04.1_amd64.json.xz"
  ],
  "Linux version 7.0.0-1018-ibm (buildd@lcy02-amd64-099) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #18-Ubuntu SMP PREEMPT Tue Oct 27 20:07:27 UTC 2026 (Ubuntu 7.0.0-1018.18-ibm 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1018-ibm_7.0.0-1018.18_amd64.json.xz"
@@ -35857,14 +36277,29 @@
  "Linux version 7.0.0-1019-azure-fde (buildd@lcy02-amd64-079) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #19~24.04.1-Ubuntu SMP PREEMPT Fri Oct 30 17:20:04 UTC 2026 (Ubuntu 7.0.0-1019.19~24.04.1-azure-fde 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1019-azure-fde_7.0.0-1019.19.24.04.1_amd64.json.xz"
  ],
+ "Linux version 7.0.0-1019-ibm (buildd@lcy02-amd64-083) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #19-Ubuntu SMP PREEMPT Thu Nov 12 22:09:39 UTC 2026 (Ubuntu 7.0.0-1019.19-ibm 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1019-ibm_7.0.0-1019.19_amd64.json.xz"
+ ],
  "Linux version 7.0.0-1019-nvidia (buildd@lcy02-amd64-042) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #19~24.04.2-Ubuntu SMP PREEMPT_DYNAMIC Sun Sep  6 17:50:44 UTC 2 (Ubuntu 7.0.0-1019.19~24.04.2-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1019-nvidia_7.0.0-1019.19.24.04.2_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1019-oem (buildd@lcy02-amd64-002) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #19-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 10 22:46:23 UTC 2026 (Ubuntu 7.0.0-1019.19-oem 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1019-oem_7.0.0-1019.19_amd64.json.xz"
  ],
  "Linux version 7.0.0-1020-azure (buildd@lcy02-amd64-039) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #21~24.04.1-Ubuntu SMP PREEMPT Thu Oct 29 16:42:29 UTC 2026 (Ubuntu 7.0.0-1020.21~24.04.1-azure 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1020-azure_7.0.0-1020.21.24.04.1_amd64.json.xz"
  ],
+ "Linux version 7.0.0-1020-azure (buildd@lcy02-amd64-058) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #21~24.04.2-Ubuntu SMP PREEMPT Tue Nov 10 01:36:36 UTC 2026 (Ubuntu 7.0.0-1020.21~24.04.2-azure 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1020-azure_7.0.0-1020.21.24.04.2_amd64.json.xz"
+ ],
  "Linux version 7.0.0-1020-azure (buildd@lcy02-amd64-082) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #21-Ubuntu SMP PREEMPT Tue Oct 27 22:34:38 UTC 2026 (Ubuntu 7.0.0-1020.21-azure 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1020-azure_7.0.0-1020.21_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1020-azure-fde (buildd@lcy02-amd64-041) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #20~24.04.1-Ubuntu SMP PREEMPT Fri Nov 13 21:16:15 UTC 2026 (Ubuntu 7.0.0-1020.20~24.04.1-azure-fde 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1020-azure-fde_7.0.0-1020.20.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1020-azure-fde (buildd@lcy02-amd64-098) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #20-Ubuntu SMP PREEMPT Fri Nov 13 03:00:51 UTC 2026 (Ubuntu 7.0.0-1020.20-azure-fde 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1020-azure-fde_7.0.0-1020.20_amd64.json.xz"
  ],
  "Linux version 7.0.0-1020-nvidia (buildd@lcy02-amd64-001) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #20~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Sun Sep 13 05:35:31 UTC 2 (Ubuntu 7.0.0-1020.20~24.04.1-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1020-nvidia_7.0.0-1020.20.24.04.1_amd64.json.xz"
@@ -35872,11 +36307,47 @@
  "Linux version 7.0.0-1020-nvidia (buildd@lcy02-amd64-097) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #20-Ubuntu SMP PREEMPT_DYNAMIC Fri Sep 11 21:16:01 UTC 2026 (Ubuntu 7.0.0-1020.20-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1020-nvidia_7.0.0-1020.20_amd64.json.xz"
  ],
+ "Linux version 7.0.0-1020-oracle (buildd@lcy02-amd64-106) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #24~24.04.1-Ubuntu SMP PREEMPT Wed Dec  2 18:26:49 UTC 2026 (Ubuntu 7.0.0-1020.24~24.04.1-oracle 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1020-oracle_7.0.0-1020.24.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1021-aws (buildd@lcy02-amd64-078) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #22-Ubuntu SMP PREEMPT Wed Dec  2 13:39:49 UTC 2026 (Ubuntu 7.0.0-1021.22-aws 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1021-aws_7.0.0-1021.22_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1021-aws (buildd@lcy02-amd64-101) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #22~24.04.1-Ubuntu SMP PREEMPT Wed Dec  2 14:32:18 UTC 2026 (Ubuntu 7.0.0-1021.22~24.04.1-aws 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1021-aws_7.0.0-1021.22.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1021-azure (buildd@lcy02-amd64-011) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #22~24.04.1-Ubuntu SMP PREEMPT Fri Nov 13 19:53:22 UTC 2026 (Ubuntu 7.0.0-1021.22~24.04.1-azure 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1021-azure_7.0.0-1021.22.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1021-azure (buildd@lcy02-amd64-044) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #22-Ubuntu SMP PREEMPT Wed Nov 11 07:34:34 UTC 2026 (Ubuntu 7.0.0-1021.22-azure 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1021-azure_7.0.0-1021.22_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1021-gcp (buildd@lcy02-amd64-108) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #23-Ubuntu SMP PREEMPT Wed Dec  2 16:07:59 UTC 2026 (Ubuntu 7.0.0-1021.23-gcp 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1021-gcp_7.0.0-1021.23_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1021-gcp (buildd@lcy02-amd64-119) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #23~24.04.1-Ubuntu SMP PREEMPT Wed Dec  2 17:45:10 UTC 2026 (Ubuntu 7.0.0-1021.23~24.04.1-gcp 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1021-gcp_7.0.0-1021.23.24.04.1_amd64.json.xz"
+ ],
  "Linux version 7.0.0-1021-nvidia (buildd@lcy02-amd64-020) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #22~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Oct  1 18:27:15 UTC 2 (Ubuntu 7.0.0-1021.22~24.04.1-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1021-nvidia_7.0.0-1021.22.24.04.1_amd64.json.xz"
  ],
  "Linux version 7.0.0-1021-nvidia (buildd@lcy02-amd64-091) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #22-Ubuntu SMP PREEMPT_DYNAMIC Wed Sep 30 00:05:03 UTC 2026 (Ubuntu 7.0.0-1021.22-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1021-nvidia_7.0.0-1021.22_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1021-oracle (buildd@lcy02-amd64-008) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #25-Ubuntu SMP PREEMPT Fri Dec 11 00:53:39 UTC 2026 (Ubuntu 7.0.0-1021.25-oracle 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1021-oracle_7.0.0-1021.25_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1021-oracle (buildd@lcy02-amd64-018) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #25~24.04.1-Ubuntu SMP PREEMPT Fri Dec 11 14:37:13 UTC 2026 (Ubuntu 7.0.0-1021.25~24.04.1-oracle 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1021-oracle_7.0.0-1021.25.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1022-gcp (buildd@lcy02-amd64-086) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #24-Ubuntu SMP PREEMPT Thu Dec 10 20:31:37 UTC 2026 (Ubuntu 7.0.0-1022.24-gcp 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1022-gcp_7.0.0-1022.24_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1022-gcp (buildd@lcy02-amd64-092) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #24~24.04.1-Ubuntu SMP PREEMPT Fri Dec 11 00:48:40 UTC 2026 (Ubuntu 7.0.0-1022.24~24.04.1-gcp 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1022-gcp_7.0.0-1022.24.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1022-ibm (buildd@lcy02-amd64-041) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #22-Ubuntu SMP PREEMPT Wed Dec  2 18:20:19 UTC 2026 (Ubuntu 7.0.0-1022.22-ibm 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1022-ibm_7.0.0-1022.22_amd64.json.xz"
  ],
  "Linux version 7.0.0-1022-nvidia (buildd@lcy02-amd64-021) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #23-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct  2 23:22:45 UTC 2026 (Ubuntu 7.0.0-1022.23-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1022-nvidia_7.0.0-1022.23_amd64.json.xz"
@@ -35884,11 +36355,23 @@
  "Linux version 7.0.0-1022-nvidia (buildd@lcy02-amd64-041) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #23~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct  3 00:07:34 UTC 2 (Ubuntu 7.0.0-1022.23~24.04.1-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1022-nvidia_7.0.0-1022.23.24.04.1_amd64.json.xz"
  ],
+ "Linux version 7.0.0-1022-oem (buildd@lcy02-amd64-006) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #22-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 19:00:09 UTC 2026 (Ubuntu 7.0.0-1022.22-oem 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1022-oem_7.0.0-1022.22_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1023-azure-fde (buildd@lcy02-amd64-019) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #23-Ubuntu SMP PREEMPT Wed Dec  2 14:51:46 UTC 2026 (Ubuntu 7.0.0-1023.23-azure-fde 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1023-azure-fde_7.0.0-1023.23_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1023-azure-fde (buildd@lcy02-amd64-055) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #23~24.04.1-Ubuntu SMP PREEMPT Wed Dec  2 16:21:00 UTC 2026 (Ubuntu 7.0.0-1023.23~24.04.1-azure-fde 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1023-azure-fde_7.0.0-1023.23.24.04.1_amd64.json.xz"
+ ],
  "Linux version 7.0.0-1023-nvidia (buildd@lcy02-amd64-004) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #24~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Mon Oct 19 16:29:35 UTC 2 (Ubuntu 7.0.0-1023.24~24.04.1-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1023-nvidia_7.0.0-1023.24.24.04.1_amd64.json.xz"
  ],
  "Linux version 7.0.0-1023-nvidia (buildd@lcy02-amd64-076) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #24-Ubuntu SMP PREEMPT_DYNAMIC Fri Oct 16 00:37:03 UTC 2026 (Ubuntu 7.0.0-1023.24-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1023-nvidia_7.0.0-1023.24_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1024-azure (buildd@lcy02-amd64-051) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #25-Ubuntu SMP PREEMPT Wed Dec  2 14:21:04 UTC 2026 (Ubuntu 7.0.0-1024.25-azure 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1024-azure_7.0.0-1024.25_amd64.json.xz"
  ],
  "Linux version 7.0.0-1024-nvidia (buildd@lcy02-amd64-012) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #25-Ubuntu SMP PREEMPT_DYNAMIC Thu Oct 22 20:12:10 UTC 2026 (Ubuntu 7.0.0-1024.25-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1024-nvidia_7.0.0-1024.25_amd64.json.xz"
@@ -35896,11 +36379,47 @@
  "Linux version 7.0.0-1024-nvidia (buildd@lcy02-amd64-051) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #25~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Oct 22 21:13:52 UTC 2 (Ubuntu 7.0.0-1024.25~24.04.1-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1024-nvidia_7.0.0-1024.25.24.04.1_amd64.json.xz"
  ],
+ "Linux version 7.0.0-1025-ibm (buildd@lcy02-amd64-054) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #25-Ubuntu SMP PREEMPT Thu Dec 10 13:56:24 UTC 2026 (Ubuntu 7.0.0-1025.25-ibm 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1025-ibm_7.0.0-1025.25_amd64.json.xz"
+ ],
  "Linux version 7.0.0-1025-nvidia (buildd@lcy02-amd64-036) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #26~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov  3 18:55:41 UTC 2 (Ubuntu 7.0.0-1025.26~24.04.1-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1025-nvidia_7.0.0-1025.26.24.04.1_amd64.json.xz"
  ],
  "Linux version 7.0.0-1025-nvidia (buildd@lcy02-amd64-061) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #26-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov  3 18:31:05 UTC 2026 (Ubuntu 7.0.0-1025.26-nvidia 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1025-nvidia_7.0.0-1025.26_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1025-oem (buildd@lcy02-amd64-059) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #25-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec 10 14:09:08 UTC 2026 (Ubuntu 7.0.0-1025.25-oem 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1025-oem_7.0.0-1025.25_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1026-azure-fde (buildd@lcy02-amd64-028) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #26~24.04.1-Ubuntu SMP PREEMPT Fri Dec 11 20:45:43 UTC 2026 (Ubuntu 7.0.0-1026.26~24.04.1-azure-fde 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1026-azure-fde_7.0.0-1026.26.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1026-azure-fde (buildd@lcy02-amd64-042) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #26-Ubuntu SMP PREEMPT Fri Dec 11 11:44:37 UTC 2026 (Ubuntu 7.0.0-1026.26-azure-fde 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1026-azure-fde_7.0.0-1026.26_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1026-nvidia (buildd@lcy02-amd64-044) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #27-Ubuntu SMP PREEMPT_DYNAMIC Sat Nov 14 04:38:36 UTC 2026 (Ubuntu 7.0.0-1026.27-nvidia 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1026-nvidia_7.0.0-1026.27_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1026-nvidia (buildd@lcy02-amd64-074) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #27~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Sat Nov 14 04:51:05 UTC 2 (Ubuntu 7.0.0-1026.27~24.04.1-nvidia 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1026-nvidia_7.0.0-1026.27.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1027-azure (buildd@lcy02-amd64-023) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #28~24.04.1-Ubuntu SMP PREEMPT Fri Dec 11 12:16:58 UTC 2026 (Ubuntu 7.0.0-1027.28~24.04.1-azure 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1027-azure_7.0.0-1027.28.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1027-azure (buildd@lcy02-amd64-093) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #28-Ubuntu SMP PREEMPT Fri Dec 11 01:12:18 UTC 2026 (Ubuntu 7.0.0-1027.28-azure 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1027-azure_7.0.0-1027.28_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1027-nvidia (buildd@lcy02-amd64-028) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #28~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec  3 00:43:22 UTC 2 (Ubuntu 7.0.0-1027.28~24.04.1-nvidia 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1027-nvidia_7.0.0-1027.28.24.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1027-nvidia (buildd@lcy02-amd64-111) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #28-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 21:54:54 UTC 2026 (Ubuntu 7.0.0-1027.28-nvidia 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1027-nvidia_7.0.0-1027.28_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1028-nvidia (buildd@lcy02-amd64-034) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #29-Ubuntu SMP PREEMPT_DYNAMIC Mon Dec  7 17:11:54 UTC 2026 (Ubuntu 7.0.0-1028.29-nvidia 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1028-nvidia_7.0.0-1028.29_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-1028-nvidia (buildd@lcy02-amd64-118) (x86_64-linux-gnu-gcc-13 (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, GNU ld (GNU Binutils for Ubuntu) 2.42) #29~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Mon Dec  7 19:41:29 UTC 2 (Ubuntu 7.0.0-1028.29~24.04.1-nvidia 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-1028-nvidia_7.0.0-1028.29.24.04.1_amd64.json.xz"
  ],
  "Linux version 7.0.0-2005-nvidia-bos (buildd@lcy02-amd64-101) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #5-Ubuntu SMP PREEMPT_DYNAMIC Thu Apr 16 04:51:18 UTC 2026 (Ubuntu 7.0.0-2005.5-nvidia-bos 7.0.0)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-2005-nvidia-bos_7.0.0-2005.5_amd64.json.xz"
@@ -35949,6 +36468,15 @@
  ],
  "Linux version 7.0.0-2024-nvidia-bos (buildd@lcy02-amd64-109) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #25-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov  3 17:49:46 UTC 2026 (Ubuntu 7.0.0-2024.25-nvidia-bos 7.0.14)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-2024-nvidia-bos_7.0.0-2024.25_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-2025-nvidia-bos (buildd@lcy02-amd64-114) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #26-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov 13 23:08:19 UTC 2026 (Ubuntu 7.0.0-2025.26-nvidia-bos 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-2025-nvidia-bos_7.0.0-2025.26_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-2026-nvidia-bos (buildd@lcy02-amd64-030) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #27-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 22:38:45 UTC 2026 (Ubuntu 7.0.0-2026.27-nvidia-bos 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-2026-nvidia-bos_7.0.0-2026.27_amd64.json.xz"
+ ],
+ "Linux version 7.0.0-2027-nvidia-bos (buildd@lcy02-amd64-024) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #28-Ubuntu SMP PREEMPT_DYNAMIC Mon Dec  7 17:48:13 UTC 2026 (Ubuntu 7.0.0-2027.28-nvidia-bos 7.0.14)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.0.0/Ubuntu_7.0.0-2027-nvidia-bos_7.0.0-2027.28_amd64.json.xz"
  ],
  "Linux version 7.0.3+deb14-amd64 (debian-kernel@lists.debian.org) (x86_64-linux-gnu-gcc-15 (Debian 15.2.0-17) 15.2.0, GNU ld (GNU Binutils for Debian) 2.46) #1 SMP PREEMPT_DYNAMIC Debian 7.0.3-1 (2026-04-30)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Debian-amd64-7.0.3/Debian_7.0.3%2Bdeb14-amd64_7.0.3-1_amd64.json.xz"
@@ -36409,6 +36937,9 @@
  "Linux version 7.3.0-9-realtime (buildd@lcy02-amd64-081) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #9.1-Ubuntu SMP PREEMPT_RT Tue Oct  6 12:12:57 UTC 2026 (Ubuntu 7.3.0-9.9.1-realtime 7.3.0-rc6)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-9-realtime_7.3.0-9.9.1_amd64.json.xz"
  ],
+ "Linux version 7.3.0-10-generic (buildd@lcy02-amd64-031) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #10~26.04.1-Ubuntu SMP PREEMPT_DYNAMIC Tue Nov 17 12:53:41 UTC 2 (Ubuntu 7.3.0-10.10~26.04.1-generic 7.3.0)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-10-generic_7.3.0-10.10.26.04.1_amd64.json.xz"
+ ],
  "Linux version 7.3.0-10-generic (buildd@lcy02-amd64-108) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #10-Ubuntu SMP PREEMPT_DYNAMIC Thu Oct 22 07:35:54 UTC 2026 (Ubuntu 7.3.0-10.10-generic 7.3.0)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-10-generic_7.3.0-10.10_amd64.json.xz"
  ],
@@ -36417,6 +36948,27 @@
  ],
  "Linux version 7.3.0-11-generic (buildd@lcy02-amd64-053) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #12-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 10:05:00 UTC 2026 (Ubuntu 7.3.0-11.12-generic 7.3.1)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-11-generic_7.3.0-11.12_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-11-realtime (buildd@lcy02-amd64-080) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #12.1-Ubuntu SMP PREEMPT_RT Fri Nov 13 20:16:05 UTC 2026 (Ubuntu 7.3.0-11.12.1-realtime 7.3.1)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-11-realtime_7.3.0-11.12.1_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-15-generic (buildd@lcy02-amd64-052) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #15-Ubuntu SMP PREEMPT_DYNAMIC Mon Nov 30 18:49:54 UTC 2026 (Ubuntu 7.3.0-15.15-generic 7.3.5)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-15-generic_7.3.0-15.15_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-23-generic (buildd@lcy02-amd64-081) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #23~26.04.1-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec 10 18:08:50 UTC 2 (Ubuntu 7.3.0-23.23~26.04.1-generic 7.3.7)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-23-generic_7.3.0-23.23.26.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-23-generic (buildd@lcy02-amd64-118) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #23-Ubuntu SMP PREEMPT_DYNAMIC Mon Dec  7 17:54:11 UTC 2026 (Ubuntu 7.3.0-23.23-generic 7.3.7)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-23-generic_7.3.0-23.23_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-24-generic (buildd@lcy02-amd64-032) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #24-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec 10 23:21:36 UTC 2026 (Ubuntu 7.3.0-24.24-generic 7.3.8)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-24-generic_7.3.0-24.24_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-27-generic (buildd@lcy02-amd64-094) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #27-Ubuntu SMP PREEMPT_DYNAMIC Tue Dec 22 17:37:16 UTC 2026 (Ubuntu 7.3.0-27.27-generic 7.3.9)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-27-generic_7.3.0-27.27_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-28-generic (buildd@lcy02-amd64-039) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #28-Ubuntu SMP PREEMPT_DYNAMIC Thu Dec 24 13:25:50 UTC 2026 (Ubuntu 7.3.0-28.28-generic 7.3.11)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-28-generic_7.3.0-28.28_amd64.json.xz"
  ],
  "Linux version 7.3.0-1001-aws (buildd@lcy02-amd64-033) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-3ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #1-Ubuntu SMP PREEMPT Mon Sep 14 14:14:30 UTC 2026 (Ubuntu 7.3.0-1001.1-aws 7.3.0-rc3)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1001-aws_7.3.0-1001.1_amd64.json.xz"
@@ -36429,6 +36981,9 @@
  ],
  "Linux version 7.3.0-1001-oracle (buildd@lcy02-amd64-028) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-3ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #1-Ubuntu SMP PREEMPT Mon Sep 14 16:27:44 UTC 2026 (Ubuntu 7.3.0-1001.1-oracle 7.3.0-rc3)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1001-oracle_7.3.0-1001.1_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1002-nvidia (buildd@lcy02-amd64-056) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #2~26.04.2-Ubuntu SMP PREEMPT_DYNAMIC Mon Nov  9 23:29:29 UTC 20 (Ubuntu 7.3.0-1002.2~26.04.2-nvidia 7.3.0)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1002-nvidia_7.3.0-1002.2.26.04.2_amd64.json.xz"
  ],
  "Linux version 7.3.0-1002-oem (buildd@lcy02-amd64-026) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #2-Ubuntu SMP PREEMPT_DYNAMIC Thu Oct  1 08:27:35 UTC 2026 (Ubuntu 7.3.0-1002.2-oem 7.3.0-rc5)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1002-oem_7.3.0-1002.2_amd64.json.xz"
@@ -36444,6 +36999,9 @@
  ],
  "Linux version 7.3.0-1003-gcp (buildd@lcy02-amd64-057) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #3-Ubuntu SMP PREEMPT Mon Oct  5 15:51:04 UTC 2026 (Ubuntu 7.3.0-1003.3-gcp 7.3.0-rc6)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1003-gcp_7.3.0-1003.3_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1003-nvidia (buildd@lcy02-amd64-104) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #3~26.04.1-Ubuntu SMP PREEMPT_DYNAMIC Mon Nov 23 19:30:27 UTC 20 (Ubuntu 7.3.0-1003.3~26.04.1-nvidia 7.3.0)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1003-nvidia_7.3.0-1003.3.26.04.1_amd64.json.xz"
  ],
  "Linux version 7.3.0-1003-oem (buildd@lcy02-amd64-068) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #3-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 14 07:44:11 UTC 2026 (Ubuntu 7.3.0-1003.3-oem 7.3.0-rc6)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1003-oem_7.3.0-1003.3_amd64.json.xz"
@@ -36463,11 +37021,65 @@
  "Linux version 7.3.0-1004-gcp (buildd@lcy02-amd64-061) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #4-Ubuntu SMP PREEMPT Thu Oct 22 10:03:12 UTC 2026 (Ubuntu 7.3.0-1004.4-gcp 7.3.0)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1004-gcp_7.3.0-1004.4_amd64.json.xz"
  ],
+ "Linux version 7.3.0-1004-nvidia (buildd@lcy02-amd64-077) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #4~26.04.1-Ubuntu SMP PREEMPT_DYNAMIC Sat Dec 19 03:00:13 UTC 20 (Ubuntu 7.3.0-1004.4~26.04.1-nvidia 7.3.9)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1004-nvidia_7.3.0-1004.4.26.04.1_amd64.json.xz"
+ ],
  "Linux version 7.3.0-1004-oem (buildd@lcy02-amd64-005) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #4-Ubuntu SMP PREEMPT_DYNAMIC Wed Oct 28 22:09:46 UTC 2026 (Ubuntu 7.3.0-1004.4-oem 7.3.0)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1004-oem_7.3.0-1004.4_amd64.json.xz"
  ],
  "Linux version 7.3.0-1004-oracle (buildd@lcy02-amd64-057) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #4-Ubuntu SMP PREEMPT Thu Oct 22 10:38:37 UTC 2026 (Ubuntu 7.3.0-1004.4-oracle 7.3.0)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1004-oracle_7.3.0-1004.4_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1005-aws (buildd@lcy02-amd64-005) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #5-Ubuntu SMP PREEMPT Wed Nov 11 21:47:51 UTC 2026 (Ubuntu 7.3.0-1005.5-aws 7.3.1)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1005-aws_7.3.0-1005.5_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1005-azure (buildd@lcy02-amd64-048) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #5-Ubuntu SMP PREEMPT Wed Nov 11 07:18:01 UTC 2026 (Ubuntu 7.3.0-1005.5-azure 7.3.1)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1005-azure_7.3.0-1005.5_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1005-azure-fde (buildd@lcy02-amd64-069) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #6-Ubuntu SMP PREEMPT Fri Nov 13 02:55:05 UTC 2026 (Ubuntu 7.3.0-1005.6-azure-fde 7.3.1)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1005-azure-fde_7.3.0-1005.6_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1005-gcp (buildd@lcy02-amd64-085) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #5-Ubuntu SMP PREEMPT Thu Nov 12 22:27:07 UTC 2026 (Ubuntu 7.3.0-1005.5-gcp 7.3.1)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1005-gcp_7.3.0-1005.5_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1005-oracle (buildd@lcy02-amd64-002) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #5-Ubuntu SMP PREEMPT Wed Nov 11 07:58:12 UTC 2026 (Ubuntu 7.3.0-1005.5-oracle 7.3.1)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1005-oracle_7.3.0-1005.5_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1007-oem (buildd@lcy02-amd64-104) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #7-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 15:34:31 UTC 2026 (Ubuntu 7.3.0-1007.7-oem 7.3.5)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1007-oem_7.3.0-1007.7_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1008-azure (buildd@lcy02-amd64-068) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #8-Ubuntu SMP PREEMPT Tue Dec  1 17:54:34 UTC 2026 (Ubuntu 7.3.0-1008.8-azure 7.3.5)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1008-azure_7.3.0-1008.8_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1008-azure (buildd@lcy02-amd64-099) (x86_64-linux-gnu-gcc-15 (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #8~26.04.1-Ubuntu SMP PREEMPT Tue Dec 15 06:40:11 UTC 2026 (Ubuntu 7.3.0-1008.8~26.04.1-azure 7.3.5)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1008-azure_7.3.0-1008.8.26.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1008-gcp (buildd@lcy02-amd64-087) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #8-Ubuntu SMP PREEMPT Wed Dec  2 11:41:49 UTC 2026 (Ubuntu 7.3.0-1008.8-gcp 7.3.5)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1008-gcp_7.3.0-1008.8_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1008-oem (buildd@lcy02-amd64-060) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #8-Ubuntu SMP PREEMPT_DYNAMIC Fri Dec 11 15:39:42 UTC 2026 (Ubuntu 7.3.0-1008.8-oem 7.3.7)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1008-oem_7.3.0-1008.8_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1008-oracle (buildd@lcy02-amd64-108) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #8-Ubuntu SMP PREEMPT Wed Dec  2 12:29:33 UTC 2026 (Ubuntu 7.3.0-1008.8-oracle 7.3.5)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1008-oracle_7.3.0-1008.8_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1009-aws (buildd@lcy02-amd64-023) (x86_64-linux-gnu-gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0, GNU ld (GNU Binutils for Ubuntu) 2.46) #9~26.04.1-Ubuntu SMP PREEMPT Mon Dec  7 22:10:01 UTC 2026 (Ubuntu 7.3.0-1009.9~26.04.1-aws 7.3.5)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1009-aws_7.3.0-1009.9.26.04.1_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1009-aws (buildd@lcy02-amd64-023) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #9-Ubuntu SMP PREEMPT Tue Dec  1 14:04:06 UTC 2026 (Ubuntu 7.3.0-1009.9-aws 7.3.5)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1009-aws_7.3.0-1009.9_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1011-azure (buildd@lcy02-amd64-117) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #11-Ubuntu SMP PREEMPT Thu Dec 10 23:03:08 UTC 2026 (Ubuntu 7.3.0-1011.11-azure 7.3.7)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1011-azure_7.3.0-1011.11_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1011-gcp (buildd@lcy02-amd64-063) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #11-Ubuntu SMP PREEMPT Fri Dec 11 04:10:19 UTC 2026 (Ubuntu 7.3.0-1011.11-gcp 7.3.7)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1011-gcp_7.3.0-1011.11_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1011-oracle (buildd@lcy02-amd64-013) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #11-Ubuntu SMP PREEMPT Fri Dec 11 16:10:51 UTC 2026 (Ubuntu 7.3.0-1011.11-oracle 7.3.7)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1011-oracle_7.3.0-1011.11_amd64.json.xz"
+ ],
+ "Linux version 7.3.0-1012-aws (buildd@lcy02-amd64-007) (x86_64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0, GNU ld (GNU Binutils for Ubuntu) 2.47) #12-Ubuntu SMP PREEMPT Fri Dec 11 17:20:01 UTC 2026 (Ubuntu 7.3.0-1012.12-aws 7.3.7)": [
+  "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Ubuntu-amd64-7.3.0/Ubuntu_7.3.0-1012-aws_7.3.0-1012.12_amd64.json.xz"
  ],
  "Linux version 7.3.3+deb14-amd64 (debian-kernel@lists.debian.org) (x86_64-linux-gnu-gcc-16 (Debian 16.2.0-4) 16.2.0, GNU ld (GNU Binutils for Debian) 2.47.50.20261021) #1 SMP PREEMPT_DYNAMIC Debian 7.3.3-1 (2026-11-07)": [
   "https://github.com/Abyss-W4tcher/volatility3-symbols/releases/download/isf-Debian-amd64-7.3.3/Debian_7.3.3%2Bdeb14-amd64_7.3.3-1_amd64.json.xz"
